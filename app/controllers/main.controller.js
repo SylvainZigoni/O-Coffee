@@ -1,6 +1,6 @@
 const mainController = {
 	homepage: (req, res) => {
-		res.render("home");
+		res.render("home", { styleSheet: "home.css" });
 	},
 };
 

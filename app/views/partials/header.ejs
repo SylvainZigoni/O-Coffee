@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <!-- Meta -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="La boutique de oCoffee des frères Pepper, spécialistes du café à Hauts-de-Cloques">
+
+    <!-- Title -->
+    <title>oCoffee</title>
+
+    <!-- Common styles -->
+    <link rel="stylesheet" href="/css/reset.css">
+    <link rel="stylesheet" href="/css/base.css">
+    <link rel="stylesheet" href="/css/common.css">
+    <link rel="stylesheet" href="/css/layout.css">
+
+    <!-- Common scripts -->
+    <script defer src="/scripts/header.js"></script>
+
+    <!-- Style à mettre en variable dynamique avec EJS-->
+    <link rel="stylesheet" href="/css/<%= styleSheet %>">
+</head>
+
+<body>
+    <header>
+        <a href="/">
+            <img src="/images/logo.svg" alt="logo oCoffee">
+            oCoffee
+        </a>
+
+        <%- include('navbar') %>
+
+    </header>
+
+    <main>
