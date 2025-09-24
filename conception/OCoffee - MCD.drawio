@@ -1,0 +1,97 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram name="Page-1" id="Su-NEx_4jLeElgscSBAt">
+    <mxGraphModel dx="1426" dy="841" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="f3cbXzjDpQAv0r4SEuio-1" value="Café" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="59" y="220" width="170" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="f3cbXzjDpQAv0r4SEuio-2" value="&lt;div&gt;&lt;u&gt;- Code référence&lt;/u&gt;&lt;/div&gt;&lt;div&gt;- Nom&lt;/div&gt;&lt;div&gt;- Disponibilité&lt;/div&gt;&lt;div&gt;- Prix unitaire&lt;/div&gt;&lt;div&gt;- Description&lt;/div&gt;" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" vertex="1" parent="f3cbXzjDpQAv0r4SEuio-1">
+          <mxGeometry y="50" width="170" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="f3cbXzjDpQAv0r4SEuio-9" value="Pays" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="609" y="220" width="160" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="f3cbXzjDpQAv0r4SEuio-10" value="&lt;u&gt;- Code pays&lt;/u&gt;&lt;br&gt;- Nom du pays" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" vertex="1" parent="f3cbXzjDpQAv0r4SEuio-9">
+          <mxGeometry y="50" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="f3cbXzjDpQAv0r4SEuio-11" value="Caractéristiques" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="530" y="440" width="160" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="f3cbXzjDpQAv0r4SEuio-12" value="&lt;u&gt;- Code caractéristique&lt;/u&gt;&lt;br&gt;- Nom caractéristique" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" vertex="1" parent="f3cbXzjDpQAv0r4SEuio-11">
+          <mxGeometry y="50" width="160" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="f3cbXzjDpQAv0r4SEuio-13" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;font style=&quot;font-size: 60px;&quot;&gt;O&#39;Coffee&lt;/font&gt;&lt;/h1&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="20" y="10" width="790" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="f3cbXzjDpQAv0r4SEuio-14" value="Contenir" style="ellipse;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="290" y="440" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="f3cbXzjDpQAv0r4SEuio-15" value="Provenir" style="ellipse;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="349" y="300" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="f3cbXzjDpQAv0r4SEuio-19" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;MCD&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="20" y="90" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="f3cbXzjDpQAv0r4SEuio-20" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="20" y="130" as="sourcePoint" />
+            <mxPoint x="820" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f3cbXzjDpQAv0r4SEuio-21" value="" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERmandOne;startArrow=ERmandOne;rounded=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="f3cbXzjDpQAv0r4SEuio-2" target="f3cbXzjDpQAv0r4SEuio-15">
+          <mxGeometry width="100" height="100" relative="1" as="geometry">
+            <mxPoint x="300" y="480" as="sourcePoint" />
+            <mxPoint x="400" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f3cbXzjDpQAv0r4SEuio-22" value="1,1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="f3cbXzjDpQAv0r4SEuio-21">
+          <mxGeometry x="0.029" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f3cbXzjDpQAv0r4SEuio-24" value="" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERzeroToMany;endFill=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="f3cbXzjDpQAv0r4SEuio-15" target="f3cbXzjDpQAv0r4SEuio-10">
+          <mxGeometry width="100" height="100" relative="1" as="geometry">
+            <mxPoint x="300" y="480" as="sourcePoint" />
+            <mxPoint x="400" y="380" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="280" y="400" />
+              <mxPoint x="410" y="470" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f3cbXzjDpQAv0r4SEuio-25" value="0,n" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="f3cbXzjDpQAv0r4SEuio-24">
+          <mxGeometry x="-0.1263" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f3cbXzjDpQAv0r4SEuio-26" value="" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERoneToMany;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="f3cbXzjDpQAv0r4SEuio-14" target="f3cbXzjDpQAv0r4SEuio-2">
+          <mxGeometry width="100" height="100" relative="1" as="geometry">
+            <mxPoint x="300" y="480" as="sourcePoint" />
+            <mxPoint x="400" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f3cbXzjDpQAv0r4SEuio-27" value="1,n" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="f3cbXzjDpQAv0r4SEuio-26">
+          <mxGeometry x="-0.0244" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f3cbXzjDpQAv0r4SEuio-28" value="" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERzeroToMany;endFill=1;rounded=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="f3cbXzjDpQAv0r4SEuio-14" target="f3cbXzjDpQAv0r4SEuio-12">
+          <mxGeometry width="100" height="100" relative="1" as="geometry">
+            <mxPoint x="300" y="480" as="sourcePoint" />
+            <mxPoint x="400" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f3cbXzjDpQAv0r4SEuio-29" value="0,n" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="f3cbXzjDpQAv0r4SEuio-28">
+          <mxGeometry x="0.0479" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f3cbXzjDpQAv0r4SEuio-31" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Relations :&lt;/h1&gt;&lt;h2&gt;Café --- Pays&lt;/h2&gt;&lt;div&gt;- Un café peut provenir au minimum &lt;font style=&quot;font-size: 16px; color: rgb(255, 0, 0);&quot;&gt;&lt;b&gt;1&lt;/b&gt;&lt;/font&gt; pays&lt;/div&gt;&lt;div&gt;- Un café peut provenir au maximum &lt;font style=&quot;font-size: 16px; color: rgb(255, 0, 0);&quot;&gt;&lt;b&gt;1&lt;/b&gt;&lt;/font&gt; pays&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;- Un payx peut etre pourvoyeur au minimum de &lt;font style=&quot;font-size: 16px; color: rgb(255, 0, 0);&quot;&gt;&lt;b&gt;0&lt;/b&gt;&lt;/font&gt; café&lt;/div&gt;&lt;div&gt;- Un pays peut etre pourvoyeur au maximum de &lt;b&gt;&lt;font style=&quot;font-size: 16px; color: rgb(255, 0, 0);&quot;&gt;n&lt;/font&gt;&lt;/b&gt; cafés&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;h2&gt;Café --- Caractéristique&lt;/h2&gt;&lt;div&gt;- Un café peut contenir au minimum &lt;b&gt;&lt;font style=&quot;color: rgb(255, 0, 0);&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;1&lt;/font&gt; &lt;/font&gt;&lt;/b&gt;caractéristique&lt;/div&gt;&lt;div&gt;- Un café peut contenir au maximum &lt;font style=&quot;color: rgb(255, 0, 0); font-size: 16px;&quot;&gt;&lt;b style=&quot;&quot;&gt;n&lt;/b&gt;&lt;/font&gt; caractéristiques&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;- Une caractéristique peut etre contenue au minimum par &lt;font&gt;&lt;b style=&quot;color: light-dark(rgb(255, 0, 0), rgb(255, 144, 144)); font-size: 16px;&quot;&gt;0&lt;/b&gt;&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt; café&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font&gt;&lt;font&gt;- Une caractéristique peut etre contenue au maximum par &lt;b style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 16px; color: rgb(255, 0, 0);&quot;&gt;n&lt;/font&gt;&lt;/b&gt; café&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="600" width="770" height="530" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
