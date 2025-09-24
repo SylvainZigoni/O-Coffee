@@ -1,76 +1,201 @@
 /* ======== About Section ======== */
 
 #about {
-    display: flex;
-    justify-content: space-between;
-    gap: 5rem;
+	display: flex;
+	justify-content: space-between;
+	gap: 5rem;
 }
 
 #about img {
-    border-radius: 0.7rem;
-    object-fit: cover;
-    width: 50%;
-    max-width: 650px;
+	border-radius: 0.7rem;
+	object-fit: cover;
+	width: 50%;
+	max-width: 650px;
 }
 
 @media screen and (max-width: 1280px) {
-    #about img {
-        display: none;
-    }
+	#about img {
+		display: none;
+	}
 }
 
 #about h1 {
-    font-size: 2.5rem;
-    font-weight: bold;
+	font-size: 2.5rem;
+	font-weight: bold;
 }
 
 #about p {
-    line-height: 1.5rem;
-    margin: 3rem 0;
-    font-size: 1.3rem;
-    line-height: 2rem;
-    text-align: justify;
+	line-height: 1.5rem;
+	margin: 3rem 0;
+	font-size: 1.3rem;
+	line-height: 2rem;
+	text-align: justify;
 }
 
 #about a {
-    width: fit-content;
+	width: fit-content;
 }
 
 /* ======== Latest Products Section ======== */
 
 #latest-products ul {
-    display: flex;
-    gap: 3rem;
-    flex-wrap: wrap;
-    justify-content: space-between;
+	display: flex;
+	gap: 3rem;
+	flex-wrap: wrap;
+	justify-content: space-between;
 
-    margin: 2.5rem 0;
+	margin: 2.5rem 0;
 }
 
 #latest-products li {
-    flex-grow: 1;
-    flex-basis: 16rem;
+	flex-grow: 1;
+	flex-basis: 16rem;
 }
 
 #latest-products article {
-    background-color: var(--color-orange);
-    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
-    border-radius: 0.5rem;
+	background-color: var(--color-orange);
+	box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px,
+		rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px,
+		rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+	border-radius: 0.5rem;
 }
 
 #latest-products article img {
-    width: 100%;
-    height: 15rem;
-    object-fit: cover;
+	width: 100%;
+	height: 15rem;
+	object-fit: cover;
 
-    border-top-left-radius: 0.5rem;
-    border-top-right-radius: 0.5rem;
+	border-top-left-radius: 0.5rem;
+	border-top-right-radius: 0.5rem;
 }
 
 #latest-products article div {
-    padding: 1.5rem;
+	padding: 1.5rem;
 }
 
 #latest-products article a {
-    margin-top: 1rem;
+	margin-top: 1rem;
+}
+
+/* ======== About us Section ======== */
+
+#about-us ul {
+	display: flex;
+	gap: 3rem;
+	flex-wrap: wrap;
+	justify-content: space-between;
+
+	margin: 2.5rem 0;
+}
+
+#about-us li {
+	flex-grow: 1;
+	flex-basis: 16rem;
+}
+
+#about-us article {
+	background-color: var(--color-orange);
+	box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px,
+		rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px,
+		rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+	border-radius: 0.5rem;
+}
+
+#about-us article img {
+	width: 100%;
+	height: 15rem;
+	object-fit: cover;
+
+	border-top-left-radius: 0.5rem;
+	border-top-right-radius: 0.5rem;
+}
+
+#about-us article div {
+	padding: 1.5rem;
+}
+
+#about-us article a {
+	margin-top: 1rem;
+}
+
+/* ======== Abiance Section ======== */
+
+#ambiance ul {
+	display: flex;
+	gap: 3rem;
+	flex-wrap: wrap;
+	justify-content: space-between;
+
+	margin: 2.5rem 0;
+}
+
+#ambiance li {
+	flex-grow: 1;
+	flex-basis: 16rem;
+}
+
+#ambiance article {
+	background-color: var(--color-orange);
+	box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px,
+		rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px,
+		rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+	border-radius: 0.5rem;
+}
+
+#ambiance article img {
+	width: 100%;
+	height: 15rem;
+	object-fit: cover;
+
+	border-top-left-radius: 0.5rem;
+	border-top-right-radius: 0.5rem;
+}
+
+#ambiance article div {
+	padding: 1.5rem;
+}
+
+#ambiance article a {
+	margin-top: 1rem;
+}
+
+/* ======== knowledge Section ======== */
+
+#knowledge ul {
+	display: flex;
+	gap: 3rem;
+	flex-wrap: wrap;
+	justify-content: space-between;
+
+	margin: 2.5rem 0;
+}
+
+#knowledge li {
+	flex-grow: 1;
+	flex-basis: 16rem;
+}
+
+#knowledge article {
+	background-color: var(--color-orange);
+	box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px,
+		rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px,
+		rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+	border-radius: 0.5rem;
+}
+
+#knowledge article img {
+	width: 100%;
+	height: 15rem;
+	object-fit: cover;
+
+	border-top-left-radius: 0.5rem;
+	border-top-right-radius: 0.5rem;
+}
+
+#knowledge article div {
+	padding: 1.5rem;
+}
+
+#knowledge article a {
+	margin-top: 1rem;
 }
