@@ -1,0 +1,7 @@
+DROP TABLE IF EXISTS "coffee";
+DROP TABLE IF EXISTS "country";
+DROP TABLE IF EXISTS "characteristic";
+
+CREATE TABLE IF NOT EXISTS "coffee" (
+    "id" SERIAL PRIMARY KEY
+)
