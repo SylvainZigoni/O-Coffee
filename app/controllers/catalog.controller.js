@@ -2,17 +2,19 @@ import mainMapper from "../datamappers/main.datamapper.js";
 
 const catalogController = {
 	async home(req, res) {
-		try {
-			const coffeeNumber = await mainMapper.countCoffee();
-			const data = await mainMapper.getLastCoffees(coffeeNumber);
-			res.render("catalog", { styleSheet: "catalog.css" });
-		} catch (error) {
-			console.error(`Erreur lors de la récupération de données`, error);
-			res.status(500).send(`Erreur lors de la récupération`);
-		}
+		// try {
+		const coffeeNumber = await mainMapper.countCoffee();
+		const data = await mainMapper.getLastCoffees(
+			coffeeNumber.coffee_number
+		);
+		res.render("catalog", { styleSheet: "catalog.css", coffees: data });
+		// } catch (error) {
+		// 	console.error(`Erreur lors de la récupération de données`, error);
+		// 	res.status(500).send(`Erreur lors de la récupération`);
+		// }
 	},
 	detail: (req, res) => {
-		res.render("coffee-detail.ejs", { styleSheet: "catalog.css" });
+		res.render("coffee-detail", { styleSheet: "catalog.css" });
 	},
 };
 

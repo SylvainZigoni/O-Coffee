@@ -10,7 +10,7 @@ const mainMapper = {
                     coffee
                 ;`,
 		});
-		return results.rows;
+		return results.rows[0];
 	},
 
 	async getLastCoffees(pNumber) {
