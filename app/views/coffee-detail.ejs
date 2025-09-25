@@ -1,9 +1,7 @@
 <%- include('partials/header') %>
 
-<section id="catalog">
-    <%= JSON.stringify(coffees,null,2) %>
+<section id="">
     <h1><%= coffees.name %></h1>
-
     <div>
         <article>
             <ul>
@@ -12,12 +10,16 @@
                 <li>Référence : <%= coffees.reference %></li>
                 <li>Origine : <%= coffees.country_name %></li>
                 <li>Prix au kilo : <%= coffees.price %> €</li>
-                <li>Caractéristique principale : <% for( const charac of coffees.characteristic ) { %>
-                    <%= coffees.charac %>
-                    <% } %></li>
-                <li>Disponible : <% if (coffees.disponibility === true) { Oui } else { Non }%>
+                <li>Caractéristiques :
+                    <% for( let i = 0; i < coffees.characteristics.length; i++ ) { %>
+                    <%= coffees.characteristics[i].characteristic %>
+                    <% } %>
+                </li>
+                </li>
+                <li>Disponible : <%= coffees.disponibility ? "Oui" : "Non"%>
                 </li>
             </ul>
+            <img src="/images/coffees/<%= coffees.reference%>.png" alt="<%= coffees.name %>">
         </article>
 </section>
 

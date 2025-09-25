@@ -53,7 +53,7 @@ const mainMapper = {
                         JSON_BUILD_OBJECT(
                             'characteristic', characteristic.name
                         )
-                    )
+                    ) AS characteristics
                 FROM
                     coffee
                 JOIN

@@ -15,7 +15,6 @@ const catalogController = {
 	},
 	async detail(req, res) {
 		const coffeeId = req.params.id;
-		console.log(coffeeId);
 		try {
 			const data = await mainMapper.getCoffeeById(Number(coffeeId));
 			if (!data) {
