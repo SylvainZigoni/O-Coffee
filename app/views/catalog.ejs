@@ -12,7 +12,7 @@
                 <h2><%= coffee.name %></h2>
                 <p>Origine <%= coffee.country_name %></p>
                 <p><%= coffee.price %> €/kg</p>
-                <a class="button-outline" href="/catalogue/id">Voir le détail</a>
+                <a class="button-outline" href="/catalogue/<%= coffee.id %>">Voir le détail</a>
             </div>
         </article>
         <% } %>

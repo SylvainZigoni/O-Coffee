@@ -1,18 +1,22 @@
 <%- include('partials/header') %>
 
 <section id="catalog">
-    <h1>Espresso</h1>
+    <%= JSON.stringify(coffees,null,2) %>
+    <h1><%= coffees.name %></h1>
 
     <div>
         <article>
             <ul>
-                <li>Café fort et concentré préparé en faisant passer de l'eau chaude à travers du café finement moulu.
+                <li><%= coffees.description %>
                 </li>
-                <li>Référence : 100955890</li>
-                <li>Origine : Italie</li>
-                <li>Prix au kilo : 20.99 €</li>
-                <li>Caractéristique principale : Corsé, Epicé</li>
-                <li>Disponible : Oui</li>
+                <li>Référence : <%= coffees.reference %></li>
+                <li>Origine : <%= coffees.country_name %></li>
+                <li>Prix au kilo : <%= coffees.price %> €</li>
+                <li>Caractéristique principale : <% for( const charac of coffees.characteristic ) { %>
+                    <%= coffees.charac %>
+                    <% } %></li>
+                <li>Disponible : <% if (coffees.disponibility === true) { Oui } else { Non }%>
+                </li>
             </ul>
         </article>
 </section>
