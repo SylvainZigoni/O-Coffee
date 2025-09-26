@@ -54,3 +54,8 @@
 #catalog button {
 	margin: 2rem auto 0 auto;
 }
+
+#article h1 {
+	padding: 3rem;
+	border-radius: 10px;
+}
